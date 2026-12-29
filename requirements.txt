@@ -1,0 +1,22 @@
+# Core data handling
+pandas
+numpy
+
+# Cheminformatics
+rdkit
+
+# Machine learning and scientific computing
+scikit-learn
+scipy
+joblib
+
+# Data visualization
+matplotlib
+seaborn
+
+# Model interpretation
+shap
+
+# Notebook environment
+jupyter
+ipykernel
